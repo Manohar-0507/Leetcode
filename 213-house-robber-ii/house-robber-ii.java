@@ -1,4 +1,5 @@
 class Solution {
+    // Done based on hints
     public int rob(int[] nums) {
         int n=nums.length;
         int[] dp=new int[n];
