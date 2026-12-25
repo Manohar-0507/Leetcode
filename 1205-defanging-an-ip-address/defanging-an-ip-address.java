@@ -1,6 +1,6 @@
 class Solution {
     public String defangIPaddr(String add) {
-        StringBuilder sb= new StringBuilder();
+         StringBuilder sb= new StringBuilder();
         for(char c:add.toCharArray())
         {
             if(c=='.')
