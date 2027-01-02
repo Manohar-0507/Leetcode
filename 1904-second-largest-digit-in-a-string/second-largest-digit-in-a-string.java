@@ -3,16 +3,16 @@ class Solution {
         int l=-1,sc=-1;
         for(char c:s.toCharArray())
         {
-            int d=c-'0';
-            if(d>9)continue;
-            if(d>l)
+            
+            if(c-'0'>9)continue;
+            if(c-'0'>l)
             {
                 sc=l;
-                l=d;
+                l=c-'0';
             }
-            else if(d!=l&&d>sc)
+            else if(c-'0'!=l&&c-'0'>sc)
             {
-                sc=d;
+                sc=c-'0';
             }
         }
         return sc;
